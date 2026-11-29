@@ -1,0 +1,12 @@
+Metadata-Version: 2.4
+Name: moolabs-py
+Version: 0.4.0
+Summary: Moolabs Python SDK (moolabs-py)
+License: Apache-2.0
+Project-URL: Homepage, https://github.com/moolabs-hq/moolabs-py
+Requires-Python: >=3.10
+Requires-Dist: httpx<1.0,>=0.27.0
+Requires-Dist: pydantic<3.0,>=2.0.0
+Requires-Dist: opentelemetry-api==1.45.2
+Requires-Dist: opentelemetry-sdk==1.45.2
+Requires-Dist: SQLAlchemy<2.1,>=1.4.54
